@@ -1,0 +1,23 @@
+
+
+import { StopEventOptions } from '@shared/types/events'
+
+const stopEvent = (event: Event, stopOptions: StopEventOptions): void => {
+  const {
+    preventDefault = true,
+    propagation = true,
+    immediatePropagation = false,
+  }: StopEventOptions = stopOptions
+
+  if (preventDefault) {
+    event.preventDefault()
+  }
+  if (propagation) {
+    event.stopPropagation()
+  }
+  if (immediatePropagation) {
+    event.stopImmediatePropagation()
+  }
+}
+
+export default stopEvent

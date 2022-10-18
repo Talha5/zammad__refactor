@@ -1,0 +1,10 @@
+
+
+import { FormKitConfig } from '@formkit/core'
+import { inject } from 'vue'
+
+const useFormKitConfig = () => {
+  return inject(Symbol.for('FormKitConfig')) as FormKitConfig
+}
+
+export default useFormKitConfig

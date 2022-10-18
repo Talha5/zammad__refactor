@@ -1,0 +1,2 @@
+class MacroPolicy < ApplicationPolicy
+end
